@@ -61,6 +61,8 @@ The PHP login system needs a local server such as XAMPP. See [its README](Aptech
 
 ## 🛠️ Recent clean-up
 
+- **Repository tidy-up:** removed Office files, PDFs, zip archives and editor settings so the repo only holds the coursework code (about 6 MB instead of 97 MB).
+- **PHP login live demo:** added a browser version that runs on GitHub Pages, and fixed image and stylesheet links that broke on GitHub Pages.
 - **Star Classes:** rebuilt the page so it is fully responsive. Shrunk the banner images from about 25 MB each to about 200 KB. Fixed the slider skipping slides (Bootstrap was loaded twice). Fixed the broken download links and the footer, which wasn't loading.
 - **JavaScript practice:** fixed crashes from a wrong `getElementById("#id")` call, a missing button id, a `home.html` reference without quotes, and undefined variables.
 - **CRUD app:** item text is now inserted safely, so typing HTML can't inject code.
