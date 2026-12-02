@@ -25,25 +25,24 @@
 | [**Rock Paper Scissors**](Aptech/js/rock%2Cpaper%2Csciessor) | Browser game with a scoreboard, keyboard shortcuts and animated results | HTML, CSS, JS |
 | [**CRUD app**](Aptech/js/crud) | Add, edit and delete items. Saved in the browser with `localStorage` | HTML, CSS, JS |
 | [**Calculator**](Aptech/web/portfolio/script.html) | Dark-theme calculator with keyboard support | HTML, CSS, JS |
-| [**PHP login system**](Aptech/php/login) | Sign up, log in and log out with hashed passwords and prepared statements | PHP, MySQL, Bootstrap |
+| [**PHP login system**](Aptech/php/login) ([live demo](https://hussainzia.github.io/aptech-coursework/Aptech/php/login/demo/)) | Sign up, log in and log out with hashed passwords and prepared statements | PHP, MySQL, Bootstrap |
 | [**News website**](Aptech/js/news%20web) | News cards generated from a JavaScript array | HTML, CSS, JS |
 
 ## 🗂️ What's inside
 
 ```
 Aptech/
-├── E-Project Star Classes/   Final e-project website + project documents
+├── E-Project Star Classes/   Final e-project website
 ├── PROJECT/                  Early versions of the e-project and footer experiments
 ├── js/                       JavaScript practice: arrays, functions, DOM, events, mini apps
 ├── advance js/               DOM, objects, arrays and API practice
-├── php/login/                PHP + MySQL login system
+├── php/login/                PHP + MySQL login system (+ demo/ for GitHub Pages)
 ├── Bootstrap/                Bootstrap layouts, sliders and components
 ├── w3school/                 CSS cards, colours and responsive layouts
 ├── web/                      HTML & CSS basics: tags, tables, flexbox, positioning
 ├── tech wiz/                 "Home Styler" pages and product cards
 ├── nav bar/ · responsive/    Navigation bar and responsive design practice
-├── Dart/                     First Dart programs
-└── ms office/                MS Word, Excel and PowerPoint assignments
+└── Dart/                     First Dart programs
 ```
 
 ## 🚀 How to run
@@ -57,6 +56,8 @@ Most projects are plain HTML, CSS and JavaScript:
 2. Open any `index.html` in your browser. For the best result, use the VS Code **Live Server** extension.
 
 The PHP login system needs a local server such as XAMPP. See [its README](Aptech/php/login/README.md) for the steps.
+
+> **Why is the PHP version not live?** GitHub Pages only serves static files (HTML, CSS, JavaScript), so it cannot run PHP, Laravel or MySQL. The [live demo](https://hussainzia.github.io/aptech-coursework/Aptech/php/login/demo/) runs the same sign-up, login and logout pages in the browser instead. To put the real PHP version online, use a PHP host such as InfinityFree or a VPS.
 
 ## 🛠️ Recent clean-up
 

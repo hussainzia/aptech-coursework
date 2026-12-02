@@ -12,3 +12,16 @@ desktop.ini
 # Dependencies and builds
 node_modules/
 vendor/
+
+# Editor settings
+.vscode/
+*.code-workspace
+
+# Office documents and archives (keep the repo for code)
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.zip

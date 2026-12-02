@@ -12,15 +12,15 @@
 
 @keyframes BgAnimation {
     0% {
-        background-image: url('./img\ 7.webp');
+        background-image: url('./img%207.webp');
     }
     30% {
         background-image: url('./img6.webp');
     }
     60% {
-        background-image: url('./img\ 8.webp');
+        background-image: url('./img%208.webp');
     }
     100% {
-        background-image: url('./img\ 9.webp');
+        background-image: url('./img%209.webp');
     }
 }

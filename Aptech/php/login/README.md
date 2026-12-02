@@ -2,6 +2,8 @@
 
 A small but secure sign-up / login system built with PHP, MySQL and Bootstrap 5.
 
+**[Try the live demo →](https://hussainzia.github.io/aptech-coursework/Aptech/php/login/demo/)** GitHub Pages can't run PHP, so the demo ([`demo/index.html`](demo/index.html)) runs the same pages and rules in the browser. Accounts are saved only on your device, and passwords are hashed with PBKDF2.
+
 | File | Purpose |
 |------|---------|
 | `schema.sql` | Creates the `db` database and the `users` table |
@@ -10,6 +12,7 @@ A small but secure sign-up / login system built with PHP, MySQL and Bootstrap 5.
 | `login.php` | Login form (checks the hashed password) |
 | `profile.php` | Page that only logged-in users can see |
 | `logout.php` | Ends the session |
+| `demo/index.html` | Browser-only live demo for GitHub Pages |
 
 ## Security features
 
