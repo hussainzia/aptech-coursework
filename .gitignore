@@ -25,3 +25,9 @@ vendor/
 *.ppt
 *.pptx
 *.zip
+
+# Secrets: never commit
+.env
+secrets.h
+*.pem
+*.key
